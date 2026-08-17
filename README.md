@@ -249,7 +249,6 @@ incident, authentication events were summarized by account and source.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceLogonEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -267,7 +266,6 @@ DeviceLogonEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceLogonEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -316,7 +314,6 @@ workstation.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceLogonEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -377,7 +374,6 @@ after obtaining access:
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -467,7 +463,6 @@ net  group /domain
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -519,7 +514,6 @@ and workstation-build notes, before crossing into the HR share.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -564,7 +558,6 @@ was included in the collected data.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceFileEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -599,7 +592,6 @@ enumeration of the RDP redirected resource.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceFileEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -639,7 +631,6 @@ accidental or opportunistic copy.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -673,7 +664,6 @@ workstation to a drive redirected through the attacker's RDP session.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceFileEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -731,7 +721,6 @@ These commands ran as `SYSTEM` with `mssense.exe` as the parent. They
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -747,7 +736,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -797,7 +785,6 @@ The operator enumerated `NH-FS-01` and accessed its shares, but this did
 ``` kql
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains "NH-FS-01"
@@ -1215,7 +1202,6 @@ within minutes of a remote interactive logon.
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceLogonEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1233,7 +1219,6 @@ DeviceLogonEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceLogonEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1250,7 +1235,6 @@ DeviceLogonEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceLogonEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1267,7 +1251,6 @@ DeviceLogonEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1286,7 +1269,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1308,7 +1290,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1326,7 +1307,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1344,7 +1324,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1362,7 +1341,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceFileEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1380,7 +1358,6 @@ DeviceFileEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceFileEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1398,7 +1375,6 @@ DeviceFileEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1415,7 +1391,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1431,7 +1406,6 @@ DeviceProcessEvents
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
 let host      = "nh-wks-it-01";
-
 DeviceEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains host
@@ -1454,7 +1428,6 @@ DeviceEvents
 ``` kql
 let startTime = datetime(2026-05-25);
 let endTime   = datetime(2026-05-31);
-
 DeviceProcessEvents
 | where TimeGenerated between (startTime .. endTime)
 | where DeviceName contains "NH-FS-01"
