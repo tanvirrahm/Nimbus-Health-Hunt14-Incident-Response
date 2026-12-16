@@ -43,7 +43,6 @@
 -   [🛡️ Containment and Incident Response Actions](#incident-response)
 -   [🔭 Detection Opportunities](#detection)
 -   [📚 KQL Query Appendix](#kql)
--   [📸 Recommended GitHub Screenshot Layout](#screenshots)
 -   [✅ Conclusion](#conclusion)
 -   [🧠 Lessons Learned](#lessons-learned)
 
@@ -1440,36 +1439,6 @@ DeviceProcessEvents
 ```
 
 ------------------------------------------------------------------------
-
-<a id="screenshots"></a>
-
-# 📸 Evidence Screenshot Layout
-
-All evidence screenshots are included in the repository and embedded directly under the finding they support.
-
-```text
-Nimbus-Health-Hunt14-Incident-Response/
-├── README.md
-└── images/
-    ├── 01-mason-reed-osint.png
-    ├── 02-role-matrix.png
-    ├── 03-credential-exposure.png
-    ├── 04-targeted-logons.png
-    ├── 05-rdp-source-change.png
-    ├── 06-initial-recon.png
-    ├── 07-onedrive-cleanup.png
-    ├── 08-file-server-enumeration.png
-    ├── 09-hr-group-enumeration.png
-    ├── 10-hr-file-access.png
-    ├── 11-data-staging.png
-    ├── 12-archive-creation.png
-    ├── 13-tsclient-enumeration.png
-    ├── 14-rdp-exfiltration.png
-    ├── 15-benign-scheduled-tasks.png
-    └── 16-service-review.png
-```
-
----
 
 <a id="conclusion"></a>
 
